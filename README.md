@@ -1,57 +1,27 @@
 # Full-Stack Developer
 
-I build web applications and digital products using **React, Node.js, Express, and MongoDB**.
+Software developer focused on building, improving, and maintaining software.
 
-I focus on turning requirements into functional, maintainable, and production-ready software.
+I work primarily with **JavaScript, TypeScript, React, Node.js, and C++**. I enjoy solving technical problems, designing systems, and turning ideas into functional applications.
 
-### Core Stack
+I'm interested in **software development opportunities**, collaborative projects, and challenging engineering problems.
 
-* **Frontend:** React, JavaScript, TypeScript, HTML, CSS
-* **Backend:** Node.js, Express
-* **Database:** MongoDB, MySQL, Supabase
-* **Mobile:** React Native
-* **Infrastructure:** Vercel, Render, Git, REST APIs
+### Technologies
 
-### Featured Projects
+- **Languages:** JavaScript, TypeScript, C++, Python
+- **Frontend:** React, HTML, CSS
+- **Backend:** Node.js, Express
+- **Databases:** MongoDB, MySQL, PostgreSQL, Supabase
+- **Tools:** Git, Linux, Docker
 
-#### Pathway
+### Projects
 
-Web application for **goal management, metrics, and execution based on OKRs**.
-
-**Stack:** React · Node.js · Express · MongoDB
-
----
-
-#### Nexo
-
-Web application designed for **student management and progress tracking in special education institutions**.
-
-The system centralizes student information and facilitates the work of professionals through an organized structure of institutions, users, and student-related records.
-
-The product is **live and actively under development**, with the goal of progressively improving its core workflows and functionality.
-
-**Stack:** React · TypeScript · Node.js · Express · Supabase
-
-**Web:** https://nexo.codetlab.com/
+- **[Nexo](https://nexo.codetlab.com/)** — Student management platform for special education institutions.
+- **Pathway** — Goal management and execution platform based on OKRs.
+- **Blackbox.cc** — Experimental software focused on automation and computational optimization.
 
 ---
 
-#### Blackbox.cc
+**Currently focused on writing code, building software, and improving as an engineer.**
 
-Experimental system focused on **automation and computational optimization**.
-
-**Stack:** Python · React · Node.js · MongoDB
-
-### Focus Areas
-
-* Full-stack development
-* REST APIs
-* Responsive interfaces
-* Frontend/backend integration
-* Data persistence
-* Modular architecture
-* Multi-tenant systems
-* Access control and security
-* Production-oriented development
-
-> Weniger aber besser.
+*Weniger, aber besser.*
